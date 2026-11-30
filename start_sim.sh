@@ -4,7 +4,7 @@
 #         ./start_sim.sh server   (no window, a bit lighter)
 # Stop everything with Ctrl+C.
 cd "$(dirname "$0")"
-source /opt/ros/jazzy/setup.bash
+source /opt/ros/lyrical/setup.bash
 trap 'kill 0' EXIT
 
 python3 make_world.py

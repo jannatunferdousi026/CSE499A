@@ -1,0 +1,7 @@
+gymnasium>=1.0
+minigrid>=3.0
+cma>=3.3
+pillow
+imageio
+numpy
+# torch: install separately with CUDA (see README step 2)
